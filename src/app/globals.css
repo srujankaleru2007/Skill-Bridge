@@ -1,0 +1,126 @@
+/* Aethronix - AI Job Searching Platform */
+@import "tailwindcss";
+
+@theme inline {
+  /* Deep Charcoal Background for OLED Black feel */
+  --color-background: #050505; 
+  --color-foreground: #F8F9FA;
+  
+  /* High-Performance Crimson Palette */
+  --color-primary: #DC143C; 
+  --color-secondary: #8B0000;
+  --color-accent: #FF4D4D;
+  
+  --color-muted: #888888;
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-card: rgba(255, 255, 255, 0.03);
+  
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* ===== Base Styles ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===== Premium Glassmorphism Utility ===== */
+.glass {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+  border-right: 1px solid rgba(255, 255, 255, 0.02);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3), inset 0 0 0 1px rgba(220, 20, 60, 0.05);
+}
+
+/* ===== Custom Crimson Scrollbar ===== */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.01);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(220, 20, 60, 0.15); /* Crimson translucent */
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(220, 20, 60, 0.4); /* Stronger Crimson on hover */
+}
+
+/* ===== Crimson Selection Styles ===== */
+::selection {
+  background: rgba(220, 20, 60, 0.3);
+  color: white;
+}
+
+/* ===== Flashcard 3D Flip Effects ===== */
+.backface-hidden {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+/* ===== Enhanced Feature Card 3D Effects ===== */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* ===== Print Styles (Ink Friendly) ===== */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  nav, 
+  header.sticky,
+  button,
+  .no-print,
+  .btn-primary {
+    display: none !important;
+  }
+
+  .min-h-screen {
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+
+  .container {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .shadow-2xl, .shadow-xl {
+    box-shadow: none !important;
+  }
+
+  .rounded-\[2rem\] {
+    border-radius: 0 !important;
+  }
+
+  section {
+    page-break-inside: avoid;
+  }
+}
