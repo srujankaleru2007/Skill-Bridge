@@ -34,7 +34,7 @@ A data-driven dashboard visualizing opportunity density, skill distribution, and
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/kachamsiddarth/hackverse.git
+https://github.com/srujankaleru2007/Skill-Bridge.git
 ```
 
 ### 2. Install dependencies
